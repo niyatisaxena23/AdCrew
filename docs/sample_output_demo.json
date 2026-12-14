@@ -1,0 +1,298 @@
+{
+  "_note": "Captured in DEMO MODE (template-based, no LLM key). With a key, the same structure is filled by real LLM calls.",
+  "input": {
+    "product_name": "Lumi Desk Lamp",
+    "category": "Home Office",
+    "description": "A minimalist LED desk lamp with adjustable warmth and a wireless charging base.",
+    "features": "Adjustable colour temperature, Wireless charging pad, Touch dimmer",
+    "benefits": "Less eye strain, One less cable on the desk",
+    "price": "$49",
+    "image_data": null,
+    "age_group": "18-24",
+    "gender": null,
+    "location": "Pune, India",
+    "interests": "studying, gadgets",
+    "customer_type": "Students",
+    "audience_description": "",
+    "objective": "Product Launch",
+    "tone": "Funny",
+    "language": "English",
+    "platforms": [
+      "Instagram",
+      "X",
+      "YouTube"
+    ],
+    "content_type": "Complete Campaign"
+  },
+  "campaign": {
+    "mode": "demo",
+    "provider": "demo",
+    "model": "demo-templates",
+    "product_analysis": {
+      "category": "Home Office",
+      "summary": "Lumi Desk Lamp is a home office offering. A minimalist LED desk lamp with adjustable warmth and a wireless charging base.",
+      "key_features": [
+        "Adjustable colour temperature",
+        "Wireless charging pad",
+        "Touch dimmer"
+      ],
+      "benefits": [
+        "Less eye strain",
+        "One less cable on the desk"
+      ],
+      "usps": [
+        "Adjustable colour temperature — Less eye strain",
+        "Wireless charging pad — One less cable on the desk"
+      ],
+      "marketing_points": [
+        "Less eye strain",
+        "One less cable on the desk",
+        "Adjustable colour temperature",
+        "Wireless charging pad",
+        "Touch dimmer",
+        "Priced at $49"
+      ]
+    },
+    "audience": {
+      "segment_summary": "Students aged 18-24 in Pune, India.",
+      "interests": [
+        "studying",
+        "gadgets"
+      ],
+      "preferences": [
+        "Clear, honest product information",
+        "Social proof and easy next steps",
+        "Content in English"
+      ],
+      "buying_behavior": "Students audiences typically compare options on social platforms before buying.",
+      "pain_points": [
+        "Unsure whether Lumi Desk Lamp fits their needs",
+        "Too many similar products to choose from",
+        "Wants clear value for the price"
+      ],
+      "recommended_tone": "Funny",
+      "tone_rationale": "Funny tone: humour makes the ad memorable and shareable.",
+      "strategies": [
+        "Lead with the main benefit for studying",
+        "Use a single, clear call-to-action",
+        "Tailor each platform to how 18-24 users browse",
+        "Align creative with the 'Product Launch' objective"
+      ]
+    },
+    "copy": {
+      "product_description": "Lumi Desk Lamp brings adjustable colour temperature, wireless charging pad, touch dimmer to studentss in Pune, India. A minimalist LED desk lamp with adjustable warmth and a wireless charging base. The result: less eye strain. Starting at $49.",
+      "headlines": [
+        "Lumi Desk Lamp walked in and everything got easier",
+        "Your home office just got an upgrade (you're welcome)",
+        "Lumi Desk Lamp: because Less eye strain shouldn't be hard",
+        "Plot twist: Adjustable colour temperature",
+        "Less stress, more Lumi Desk Lamp"
+      ],
+      "slogans": [
+        "Lumi Desk Lamp. Less eye strain.",
+        "Made for studentss.",
+        "Adjustable colour temperature, every day.",
+        "Choose Lumi Desk Lamp.",
+        "Home office, reimagined."
+      ],
+      "captions": [
+        "Lumi Desk Lamp is here — Less eye strain.",
+        "Adjustable colour temperature. Less eye strain. That's Lumi Desk Lamp. Starting at $49.",
+        "Looking for home office that fits your life? Lumi Desk Lamp brings adjustable colour temperature, wireless charging pad, touch dimmer to studentss in Pune, India. A minimalist LED desk lamp with adjustable warmth and a wireless charging base. The result: less eye strain. Starting at $49."
+      ],
+      "ctas": [
+        "Be among the first",
+        "Pre-order now",
+        "Join the launch",
+        "Get early access",
+        "Visit us in Pune, India"
+      ],
+      "hashtags": [
+        "#LumiDeskLamp",
+        "#HomeOffice",
+        "#Studying",
+        "#Gadgets",
+        "#ProductLaunch",
+        "#Students",
+        "#PuneIndia",
+        "#Newarrival",
+        "#Musthave"
+      ]
+    },
+    "social": {
+      "Instagram": {
+        "title": "",
+        "post": "Lumi Desk Lamp walked in and everything got easier ✨\n\nLumi Desk Lamp is here — Less eye strain.\n\nAdjustable colour temperature. Less eye strain. That's Lumi Desk Lamp. Starting at $49.\n\n👉 Be among the first",
+        "hashtags": [
+          "#LumiDeskLamp",
+          "#HomeOffice",
+          "#Studying",
+          "#Gadgets",
+          "#ProductLaunch",
+          "#Students",
+          "#PuneIndia",
+          "#Newarrival",
+          "#Musthave"
+        ],
+        "cta": "Be among the first",
+        "notes": "Pair with a square or 4:5 product visual; put hashtags after a line break."
+      },
+      "X": {
+        "title": "",
+        "post": "Lumi Desk Lamp walked in and everything got easier Be among the first. #LumiDeskLamp #HomeOffice",
+        "hashtags": [
+          "#LumiDeskLamp",
+          "#HomeOffice"
+        ],
+        "cta": "Be among the first",
+        "notes": "Under 280 characters including hashtags."
+      },
+      "YouTube": {
+        "title": "Lumi Desk Lamp — Lumi Desk Lamp walked in and everything got easier",
+        "post": "Lumi Desk Lamp is here — Less eye strain.\n\nIn this video: what Lumi Desk Lamp is, who it's for, and why it matters.\n\nBe among the first.",
+        "hashtags": [
+          "#LumiDeskLamp",
+          "#HomeOffice",
+          "#Studying",
+          "#Gadgets"
+        ],
+        "cta": "Be among the first",
+        "notes": "Title ≤100 chars; first two description lines show in search."
+      }
+    },
+    "creative": {
+      "concepts": [
+        {
+          "name": "Hero Product",
+          "idea": "Lumi Desk Lamp centred as the hero, headline: “Lumi Desk Lamp walked in and everything got easier”.",
+          "layout": "Product centre-right, headline top-left, CTA bottom",
+          "product_placement": "Large, slightly angled, sharp focus",
+          "lighting": "Soft key light with a gentle rim light",
+          "background": "Smooth gradient using #7C3AED and #F59E0B"
+        },
+        {
+          "name": "In Real Life",
+          "idea": "Students using Lumi Desk Lamp in a Pune, India setting.",
+          "layout": "Rule of thirds, product in the lower-right third",
+          "product_placement": "In use, in the person's hands",
+          "lighting": "Natural daylight, warm tones",
+          "background": "Lifestyle scene relevant to studying, gadgets"
+        },
+        {
+          "name": "Benefit Spotlight",
+          "idea": "Visual metaphor for: Adjustable colour temperature — Less eye strain.",
+          "layout": "Split layout: benefit icon left, product right",
+          "product_placement": "Floating with subtle shadow",
+          "lighting": "High-contrast studio lighting",
+          "background": "Flat #FDF2F8 with #F59E0B accents"
+        }
+      ],
+      "palette": [
+        "#7C3AED",
+        "#F59E0B",
+        "#FDF2F8",
+        "#1F2937"
+      ],
+      "visual_style": "funny home office advertising, clean composition, premium commercial photography",
+      "image_prompts": [
+        {
+          "label": "Hero shot",
+          "prompt": "Professional commercial photograph of Lumi Desk Lamp, a home office, centred on a smooth #7C3AED to #F59E0B gradient background, soft key light with rim light, sharp focus, generous negative space for headline, premium advertising style, ultra detailed",
+          "aspect_ratio": "1:1"
+        },
+        {
+          "label": "Lifestyle",
+          "prompt": "Students aged 18-24 using Lumi Desk Lamp in a bright, natural setting in Pune, India, candid lifestyle photography, warm daylight, shallow depth of field, funny mood",
+          "aspect_ratio": "4:5"
+        },
+        {
+          "label": "Banner",
+          "prompt": "Wide web banner background for Lumi Desk Lamp (home office), #7C3AED and #F59E0B colour palette, abstract geometric shapes, product on the right third, empty left side for copy, modern, clean",
+          "aspect_ratio": "16:9"
+        },
+        {
+          "label": "Story",
+          "prompt": "Vertical mobile story ad for Lumi Desk Lamp: product close-up, bold colour blocking in #F59E0B, dynamic angle, studio lighting, space at top and bottom for text",
+          "aspect_ratio": "9:16"
+        }
+      ],
+      "poster_banner_concepts": [
+        {
+          "format": "Poster",
+          "description": "Large product hero with the headline “Lumi Desk Lamp walked in and everything got easier” and CTA “Be among the first” in a bottom bar."
+        },
+        {
+          "format": "Web banner",
+          "description": "Left: slogan “Lumi Desk Lamp. Less eye strain.”. Right: product on gradient. CTA button in #F59E0B."
+        },
+        {
+          "format": "Story",
+          "description": "Three swipe frames: problem → product → offer with CTA sticker."
+        }
+      ]
+    },
+    "video": {
+      "title": "Lumi Desk Lamp — Lumi Desk Lamp walked in and everything got easier",
+      "duration_recommendation": "30 seconds (15 s cut-down for Stories/Reels)",
+      "scenes": [
+        {
+          "scene": 1,
+          "duration": "0-5s",
+          "visual": "Close-up of the problem: Unsure whether Lumi Desk Lamp fits their needs",
+          "voiceover": "Unsure whether Lumi Desk Lamp fits their needs.",
+          "transition": "Quick cut"
+        },
+        {
+          "scene": 2,
+          "duration": "5-12s",
+          "visual": "Product reveal: Lumi Desk Lamp on a clean background",
+          "voiceover": "Meet Lumi Desk Lamp.",
+          "transition": "Slide-in"
+        },
+        {
+          "scene": 3,
+          "duration": "12-20s",
+          "visual": "Showcase of Adjustable colour temperature",
+          "voiceover": "Adjustable colour temperature.",
+          "transition": "Match cut"
+        },
+        {
+          "scene": 4,
+          "duration": "20-26s",
+          "visual": "Students enjoying Less eye strain",
+          "voiceover": "Less eye strain.",
+          "transition": "Cross-dissolve"
+        },
+        {
+          "scene": 5,
+          "duration": "26-30s",
+          "visual": "Logo, slogan “Lumi Desk Lamp. Less eye strain.”, CTA “Be among the first”",
+          "voiceover": "Lumi Desk Lamp. Less eye strain. Be among the first.",
+          "transition": "Fade out"
+        }
+      ],
+      "voiceover_script": "Unsure whether Lumi Desk Lamp fits their needs. Meet Lumi Desk Lamp. Adjustable colour temperature. Less eye strain. Lumi Desk Lamp. Less eye strain. Be among the first.",
+      "music_style": "Playful upbeat pop",
+      "effects": [
+        "Kinetic text for the headline",
+        "Soft zoom on product shots",
+        "Brand-colour end card"
+      ]
+    },
+    "qa": {
+      "approved": true,
+      "scores": {
+        "grammar": null,
+        "consistency": null,
+        "audience_fit": null,
+        "claim_safety": 10,
+        "platform_fit": 10
+      },
+      "issues": [],
+      "unsupported_claims": [],
+      "summary": "Demo mode: only rule-based checks ran (unsupported claims, platform length limits). Grammar, consistency and audience-fit review need a live LLM.",
+      "revisions": {},
+      "auto_fixes": []
+    }
+  }
+}

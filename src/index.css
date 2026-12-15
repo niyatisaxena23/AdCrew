@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-white text-ink font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-violet-600; outline-style: solid; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn text-white shadow-lift hover:brightness-110; background-image: linear-gradient(135deg, #6D4AFF, #2F6BFF); }
+  .btn-ghost { @apply btn border border-line bg-white text-ink hover:bg-violet-50; }
+  .btn-sm { @apply px-3 py-1.5 text-xs rounded-lg; }
+  .card { @apply rounded-2xl border border-line bg-white p-6 shadow-lift; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm placeholder:text-ink-faint focus:border-violet-500; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-ink; }
+  .chip { @apply inline-flex items-center rounded-full border px-3.5 py-1.5 text-sm font-medium transition cursor-pointer select-none; }
+  .chip-off { @apply border-line bg-white text-ink-soft hover:border-violet-300; }
+  .chip-on { @apply border-violet-600 bg-violet-600 text-white; }
+}
+
+/* The hero's one orchestrated moment: agents light up in sequence, once. */
+@keyframes agent-on { from { background-color: #fff; border-color: #E6E2F5; transform: translateX(0); }
+                      to   { background-color: #F3EFFF; border-color: #A58BFF; transform: translateX(6px); } }
+@keyframes dot-on { from { background-color: #D9D4EE; } to { background-color: #6D4AFF; } }
+.pipe-row { animation: agent-on .5s ease forwards; }
+.pipe-dot { animation: dot-on .3s ease forwards; }
+
+@keyframes slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(260%); } }
+.bar-indeterminate::after { content: ''; position: absolute; inset: 0; width: 40%; border-radius: 9999px;
+  background-image: linear-gradient(90deg, transparent, #6D4AFF, #2F6BFF, transparent); animation: slide 1.2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pipe-row, .pipe-dot { animation-duration: .01s !important; animation-delay: 0s !important; }
+  .bar-indeterminate::after { animation: none; width: 100%; opacity: .5; }
+}
